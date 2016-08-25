@@ -2,6 +2,7 @@ This page shows how to build the MongoDB environment for the running of GoWeb pr
 
 # 1. Install MongoDB
 
+```
 [1].download mongodb (http://www.mongodb.org/downloads)
 
     $ curl -O https://fastdl.mongodb.org/linux/mongodb-linux-x86_64-3.2.6.tgz
@@ -20,6 +21,7 @@ This page shows how to build the MongoDB environment for the running of GoWeb pr
 
 [4].review result
     “$ echo ${PATH} ” or “$ mongo”
+```
 
 # 2.make db and log setting
     create dir db：$ mkdir -p /usr/local/mongodb3.2.6/data/db
