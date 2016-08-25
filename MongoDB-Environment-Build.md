@@ -1,6 +1,6 @@
 This page shows how to build the MongoDB environment for the running of GoWeb project.
 
-1. Install MongoDB
+# 1. Install MongoDB
 
 [1].download mongodb (http://www.mongodb.org/downloads)
 
@@ -19,19 +19,16 @@ This page shows how to build the MongoDB environment for the running of GoWeb pr
     save and exit, then run "$ source ~/.bashrc"
 
 [4].review result
-
     “$ echo ${PATH} ” or “$ mongo”
 
-2.make db and log setting
-
+# 2.make db and log setting
     create dir db：$ mkdir -p /usr/local/mongodb3.2.6/data/db
 
     create dir log：$ mkdir /usr/local/mongodb3.2.6/log
 
     create file mongodb.log：$ touch /usr/local/mongodb3.2.6/log/mongodb.log
 
-3.make mongodb start config
-
+# 3.make mongodb start config
     $ touch /usr/local/mongodb3.2.6/mongodb.conf
 
 set content of mongodb.conf as:
@@ -46,12 +43,10 @@ set content of mongodb.conf as:
 
     oplogSize=2048 #similar to mysql’s log scroll，unit is MB
 
-4.run mongodb
-
+# 4.run mongodb
     $mongod -f /usr/local/mongodb3.2.6/mongodb.conf
 
-5.create db and user
-
+# 5.create db and user
   link mongodb : $ mongo 127.0.0.1:10001
 
   create db : > use goweb_test
@@ -59,4 +54,4 @@ set content of mongodb.conf as:
   create user : > db.createUser({"user":"goweb_test", "pwd":"goweb_test", roles:[]})
 
 
-mongodb environment build finish, run test cases in GoWeb (dir "src/tests").
+# mongodb environment build finish, run test cases in GoWeb (dir "src/tests").
