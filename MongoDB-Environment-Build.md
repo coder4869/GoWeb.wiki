@@ -1,0 +1,1 @@
+This page shows how to build the MongoDB environment for the running of GoWeb project.
