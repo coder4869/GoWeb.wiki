@@ -1,4 +1,4 @@
-Welcome to the GoWeb wiki!
+Welcome to the GoWeb wiki of Coder4869 (Email: coder4869@gmail.com) !
 
 GoWeb is a go project which contains basic usage example for mongodb and mysql. More functions are in developing.
 
